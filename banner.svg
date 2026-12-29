@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="265" viewBox="0 0 1100 265">
+<title>Venkatesan Mohanram · AI Engineering Lead</title>
+<defs><radialGradient id="a"><stop stop-color="#455c9c"/><stop offset="1" stop-color="#05091b"/></radialGradient><radialGradient id="b" cx=".5" cy=".02" r=".78"><stop stop-color="#ffd6a8"/><stop offset=".17" stop-color="#73aeff"/><stop offset=".43" stop-color="#202e67"/><stop offset="1" stop-color="#060b1f"/></radialGradient></defs>
+<rect width="1100" height="265" fill="#05091b"/><circle cx="910" cy="166" r="341" fill="url(#a)"/>
+<g stroke="#aec8ff" stroke-opacity=".55" fill="none"><circle cx="910" cy="151" r="188"/><circle cx="910" cy="151" r="156" stroke-dasharray="2 6"/><circle cx="910" cy="151" r="125"/><ellipse cx="910" cy="146" rx="234" ry="46" transform="rotate(-23 910 146)"/></g><circle cx="910" cy="149" r="92" fill="url(#b)"/>
+<g fill="#ffddaf"><circle cx="792" cy="110" r="5"/><circle cx="1031" cy="54" r="4"/><circle cx="722" cy="151" r="3"/><circle cx="56" cy="80" r="5"/></g>
+<text x="76" y="87" font-size="19" font-family="monospace" letter-spacing="3" fill="#ffdbac">AI ENGINEERING LEAD</text><text x="46" y="166" font-size="58" font-family="Arial,sans-serif" letter-spacing="-2" fill="white">Venkatesan <tspan font-family="Georgia,serif" font-style="italic" fill="#ffe1bc">Mohanram</tspan></text>
+</svg>
